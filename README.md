@@ -10,6 +10,10 @@ There is no build step or runtime dependency.
 - `style.css`: layout, colors, and responsive styling.
 - `favicon.svg`: browser icon.
 
+When changing `style.css` or `favicon.svg`, update its `?v=` value in both HTML files
+to the first 12 characters of the new file’s SHA-256 (`sha256sum style.css favicon.svg`).
+This keeps browsers and Cloudflare from reusing an older design.
+
 Preview by opening `index.html` in a browser or running
 `python3 -m http.server 8000` in this directory.
 
