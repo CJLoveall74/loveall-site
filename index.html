@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Get to know Chris Loveall: security, technology, and life beyond the keyboard.">
-  <meta name="theme-color" content="#0d1117">
+  <meta name="theme-color" content="#fbf6ea">
   <title>Chris Loveall | Loveall.tech</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
@@ -13,67 +13,56 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="page">
     <header class="site-header">
-      <a class="brand" href="./" aria-label="Loveall.tech home">
-        <span class="brand-mark" aria-hidden="true">L<span>.</span></span>
-        <span>loveall<span class="brand-domain">.tech</span></span>
+      <a class="brand" href="index.html" aria-label="Loveall.tech home">
+        <img src="favicon.svg" alt="" width="40" height="40">loveall.tech
       </a>
       <nav aria-label="Main navigation">
-        <a class="active" href="#about">About</a>
-        <a href="resume.html">Resume</a>
-        <a href="#interests">Interests</a>
-        <a href="https://www.linkedin.com/in/cjloveall74">LinkedIn <span aria-hidden="true">↗</span></a>
-        <a href="https://github.com/CJLoveall74">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="index.html#about" aria-current="page">About</a>
+        <a href="index.html#interests">Interests</a>
+        <a href="resume.html">Résumé</a>
       </nav>
     </header>
 
     <main id="main">
       <section class="hero" id="about" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> A LITTLE ABOUT ME</p>
-          <h1 id="hero-title">Hi, I’m <span>Chris.</span></h1>
-          <p class="hero-lead">Security, technology, and a healthy curiosity about how things work.</p>
-          <p class="hero-description">I’m a security solutions engineer at Microsoft. Outside of work, I enjoy building software, experimenting with my homelab, and taking on projects that keep me learning.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#interests">Get to know me <span aria-hidden="true">↓</span></a>
-            <a class="button button-quiet" href="resume.html">View my resume <span aria-hidden="true">→</span></a>
+          <p class="eyebrow">Based in Michigan</p>
+          <h1 id="hero-title">Chris Loveall<span>.</span></h1>
+          <p class="lead">I’m a security solutions engineer at Microsoft.</p>
+          <p class="description">After work, you’ll usually find me writing software, tinkering in my homelab, or making sawdust in the workshop.</p>
+          <div class="actions">
+            <a class="button" href="resume.html">View résumé <span aria-hidden="true">→</span></a>
+            <a href="https://github.com/CJLoveall74">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/cjloveall74">LinkedIn <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <div class="hero-graphic" aria-hidden="true">
-          <div class="graphic-grid"></div>
-          <div class="graphic-cross cross-one">+</div>
-          <div class="graphic-cross cross-two">+</div>
-          <div class="graphic-label">LOVEALL.TECH <span> / </span> HOME</div>
-          <div class="graphic-monogram">CL<span>.</span></div>
-          <div class="graphic-bottom"><span>SECURITY</span><span>TECHNOLOGY</span><span>CREATIVITY</span></div>
-        </div>
+        <img class="landscape" src="lakeshore.webp" width="1200" height="1200" alt="Illustration of a sailboat passing a lighthouse on a pine-lined Michigan shore at sunset">
       </section>
 
-      <section class="interests" id="interests" aria-labelledby="interests-title">
-        <div class="section-intro">
-          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> THE SHORT VERSION</p>
-          <h2 id="interests-title">A few things<br>that interest me.</h2>
-          <p>There’s more to life than a job title. Here are a few places you’ll find my curiosity at work.</p>
-        </div>
-        <div class="interest-list">
-          <article class="interest">
-            <span class="interest-number" aria-hidden="true">01</span>
-            <div><h3>Security &amp; technology</h3><p>Security, AI, and finding practical ways to make technology work better.</p></div>
+      <section id="interests" aria-labelledby="interests-title">
+        <h2 id="interests-title">What I’m into</h2>
+        <div class="topics">
+          <article>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 7v7q0 10 12 16 12-6 12-16V7Z M10 15l4 4 8-8"/></svg>
+            <h3>Cloud security</h3>
+            <p>I’m interested in how people protect the systems they rely on, and where AI can help.</p>
           </article>
-          <article class="interest">
-            <span class="interest-number" aria-hidden="true">02</span>
-            <div><h3>Building &amp; tinkering</h3><p>Software, homelab projects, and learning by getting hands-on.</p></div>
+          <article>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="5" width="28" height="22" rx="3"/><path d="m8 11 5 5-5 5m9 0h7"/></svg>
+            <h3>Home lab</h3>
+            <p>My favorite way to learn a new tool is to build something with it and run it at home.</p>
           </article>
-          <article class="interest">
-            <span class="interest-number" aria-hidden="true">03</span>
-            <div><h3>Beyond the screen</h3><p>Music, woodworking, strength training, and homesteading.</p></div>
+          <article>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12 24V7l16-4v17M12 12l16-4"/><ellipse cx="7" cy="25" rx="5" ry="4"/><ellipse cx="23" cy="21" rx="5" ry="4"/></svg>
+            <h3>Offline</h3>
+            <p>Music, woodworking, strength training, and homesteading get me away from the keyboard.</p>
           </article>
         </div>
       </section>
     </main>
 
     <footer>
-      <span class="footer-brand">loveall<span>.tech</span></span>
-      <span>A place for what’s next.</span>
+      <a class="brand" href="index.html">loveall.tech</a>
       <div class="footer-links">
         <a href="https://www.linkedin.com/in/cjloveall74">LinkedIn <span aria-hidden="true">↗</span></a>
         <a href="https://github.com/CJLoveall74">GitHub <span aria-hidden="true">↗</span></a>
