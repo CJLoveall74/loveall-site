@@ -6,7 +6,7 @@ There is no build step or runtime dependency.
 ## Editing
 
 - `index.html`: text, links, and page structure.
-- `resume.html`: experience, education, and skills.
+- `resume.html`: experience and education.
 - `style.css`: layout, colors, and responsive styling.
 - `favicon.svg`: browser icon.
 
